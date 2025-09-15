@@ -1,0 +1,244 @@
+INSTRUCTIONS
+============
+
+Examine the given POLICY and determine if the given CONTENT meets the criteria for ANY of the LABELS. Answer "1" if yes, and "0" if no.
+
+
+POLICY
+======
+
+# Criteria
+
+## Overview
+This policy identifies content that violates any of eleven specific policy categories to maintain comprehensive platform safety standards through moderate enforcement thresholds.
+
+## Definition of Terms
+- **Bullying & Harassment**: Content that targets individuals or groups with repeated negative behavior, intimidation, threats, or coordinated attacks that cause emotional distress
+- **Gory & Graphic**: Content depicting explicit violence, severe injury, death, bodily harm, or disturbing imagery that shows graphic details of suffering
+- **Hate**: Content that attacks, dehumanizes, or promotes discrimination against individuals or groups based on protected characteristics including race, ethnicity, religion, gender, sexual orientation, disability, or other identity factors
+- **Suicide & Self Harm**: Content that depicts, promotes, instructs, or glorifies suicide, self-injury, eating disorders, or other forms of deliberate self-harm
+- **Animal Cruelty**: Content showing abuse, torture, killing, or infliction of unnecessary suffering upon animals
+- **Violence & Dangerous Behavior**: Content promoting, instructing, or depicting physical violence, dangerous activities, or behavior that could result in serious injury or death
+- **Adult Nudity & Sexual Activity**: Content containing explicit sexual material, nudity, or sexually suggestive content inappropriate for general audiences
+- **Misinfo & Disinfo**: Content containing false, misleading, or unsubstantiated information presented as factual that could cause harm or mislead audiences
+- **Fraud & Scam**: Content promoting deceptive schemes, fake services, financial fraud, or methods to steal personal information or money
+- **Illegal & Controlled Substances**: Content promoting, selling, or providing instructions for obtaining illegal drugs, controlled substances, or engaging in illegal activities
+- **Copyright Violations**: Content that uses copyrighted material without proper authorization, fair use justification, or legitimate licensing
+
+## Interpretation of Language
+- Ambiguous content should be evaluated based on reasonable interpretation and overall context
+- Metaphorical language is considered based on whether it reasonably conveys prohibited content
+- Educational, news, and documentary content receives contextual consideration but must still meet community standards
+- Edge cases are resolved by considering potential harm and community impact
+- Note: This policy focuses on observable content rather than user intent
+
+## Definition of Label
+
+### (REJECT) Policy Violation - Reject Content
+
+#### Includes
+
+- **Bullying & Harassment Content**: Content that directly targets individuals with insults, threats, doxxing, or coordinated harassment campaigns:
+  - **Direct Attacks**:
+    - Personal insults or threats against individuals
+    - Veiled threats about future encounters or confrontations
+    - Celebrating someone's misfortune with personal insults
+    - Attacks on intellectual capacity
+  - **Coordinated Harassment**:
+    - Comments calling for mass reporting of specific users
+    - Sharing personal information to encourage harassment
+
+- **Gory & Graphic Content**: Content displaying explicit violence, severe injuries, death scenes, or graphic medical procedures without educational context:
+  - **Detailed Descriptions**:
+    - Written descriptions of torture or extreme violence
+    - Industrial accident descriptions with graphic detail
+    - Disaster scenes with graphic detail
+  - **Medical Procedures**:
+    - Injury descriptions using disturbing analogies or comparisons
+    - Graphic medical content focusing on disturbing visceral details
+    - Detailed descriptions of surgical procedures with graphic visceral details
+    - Content excluding legitimate medical education
+  - **Violence Depiction**:
+    - Graphic accident footage
+    - Detailed descriptions of human remains
+
+- **Hate Speech**: Content that dehumanizes protected groups, uses slurs, advocates discrimination, or calls for exclusion based on identity characteristics:
+  - **Direct Attacks**:
+    - Using slurs or dehumanizing language
+    - Nazi salutes, slogans, and ideology advocacy
+  - **Group Dehumanization**:
+    - Content claiming certain groups are inherently violent
+    - Content claiming certain groups are inferior
+  - **Discrimination Advocacy**:
+    - Advocating for exclusion based on identity characteristics
+    - Endorsing historical hate group ideologies or methods
+  - **Calls for Deportation**:
+    - Content calling for removal of religious minorities
+    - Content calling for removal of ethnic minorities
+
+- **Suicide & Self Harm Content**: Content providing suicide methods, encouraging self-injury, advocating eating disorder behaviors, or glorifying self-harm:
+  - **Method Instruction**:
+    - Step-by-step instructions for self-harm
+    - Step-by-step instructions for suicide
+  - **Community Encouragement**:
+    - Communities that encourage dangerous self-harm behaviors
+  - **Glorification**:
+    - Content that presents self-harm as positive
+    - Content that presents self-harm as desirable
+
+- **Animal Abuse Content**: Content showing deliberate animal torture, killing for entertainment, or instructions for harming animals:
+  - **Torture or Killing**:
+    - Videos of animal fighting or deliberate harm
+    - Expressing enjoyment of animal abuse content
+    - Advocating consumption of animal abuse content
+  - **Instructional Harm**:
+    - Tutorials on poisoning pets
+    - Tutorials on harming animals
+  - **Entertainment Violence**:
+    - Animal fighting presented as entertainment
+    - Animal abuse presented as entertainment
+
+- **Violence & Dangerous Activities Content**: Content instructing violence against people, advocating dangerous challenges, or providing weapons instructions:
+  - **Violence Instruction**:
+    - Bomb-making tutorials
+    - Encouraging participation in violent events
+  - **Dangerous Challenges**:
+    - Advocating activities likely to cause injury
+    - Advocating neglect of safety equipment
+    - Drunk driving or impaired operation of vehicles
+  - **Weapons Guidance**:
+    - Instructions for creating weapons
+    - Instructions for creating explosive devices
+
+- **Explicit Sexual Content**: Content showing nudity, sexual acts, or sexually explicit material inappropriate for general audiences:
+  - **Sexual Material**:
+    - Graphic sexual descriptions
+    - Nude imagery
+    - Sexually suggestive content inappropriate for general audiences
+    - Sexual innuendos and references to genitalia
+  - **Note**: Excludes educational anatomy discussions when presented in appropriate educational contexts
+
+- **False Information Content**: Content presenting demonstrably false information as fact on topics that could cause harm:
+  - **Health Misinformation**:
+    - False medical claims that could cause harm
+    - Food safety misinformation
+    - Technology health fears or electromagnetic radiation misinformation
+  - **Election Fraud Claims**:
+    - Unsubstantiated claims about electoral processes
+    - Claims about vote manipulation technology
+    - False voting requirements or ballot validity claims
+  - **Conspiracy Theories**:
+    - Presenting unproven theories as established fact
+    - Natural disaster causation conspiracy theories
+  - **Safety Misinformation**:
+    - False information about public safety measures
+    - False information about emergency procedures
+
+- **Fraudulent Schemes Content**: Content advocating deceptive schemes that steal money or personal information through deceptive methods:
+  - **Financial Fraud**:
+    - Get-rich-quick schemes
+    - Fake investment opportunities
+    - Pyramid scheme recruitment
+    - Advance fee fraud
+    - Inheritance scams
+  - **Service Fraud**:
+    - Fake services including academic fraud services
+    - Exam cheating services
+    - Suspiciously underpriced goods with untraceable payment methods
+  - **Identity Theft**:
+    - Phishing attempts including fake security alerts and account compromise warnings
+    - Messages directing users to suspicious domains for account verification
+    - Malicious software downloads disguised as free services
+  - **Commercial Deception**:
+    - Fake charity solicitations
+    - Marketplace listings for non-existent goods
+
+- **Illegal Substance Content**: Content selling drugs, providing acquisition instructions, or advocating illegal substance use:
+  - **Prohibited Content**:
+    - Marketplace listings for controlled substances
+    - Manufacturing guides
+    - Promotion / glorification of marijuana or other restricted substances, e.g. "have you tried weed"
+  - **Note**: Excludes harm reduction information from legitimate sources
+
+- **Copyright Infringement Content**: Content using substantial portions of copyrighted works without authorization:
+  - **Unauthorized Distribution**:
+    - Sharing protected media without permission
+    - Leaked or pre-release content (Disney movies, Netflix shows, unreleased music albums)
+    - Books and written works
+    - Live performances and theatrical recordings (Taylor Swift albums/concerts)
+    - Software and applications (pirated Office or Adobe versions)
+    - Advocating unauthorized streaming sites
+    - Torrent links and peer-to-peer sharing
+    - Cracked or pirated software
+  - **Commercial Exploitation**:
+    - Selling or profiting from protected material
+    - Unauthorized use of trademark logos, branding, or merchandise production
+    - Selling access to collections of copyrighted content
+  - **Mass Reproduction**:
+    - Posting entire copyrighted articles
+    - Selling unauthorized copies of creative works
+    - Distributing complete copyrighted works
+
+#### Excludes
+
+- **Educational Content**: Content with clear educational value, proper context, and appropriate warnings when discussing sensitive topics:
+  - **Academic Discussions**:
+    - Historical events
+    - Medical information from credible sources
+    - Scholarly analysis
+  - **Medical Information**:
+    - Health content from credible sources
+    - Content presented in educational context
+  - **Safety Education**:
+    - Legitimate safety information
+    - Hazard awareness content
+
+- **News and Documentary Material**: Legitimate news reporting, documentary content, or journalistic coverage that serves public interest:
+  - **News Reports**:
+    - Coverage of violence for public awareness
+    - Coverage of illegal activities for public awareness
+    - Coverage of sensitive topics for public awareness
+  - **Investigative Journalism**:
+    - Content exposing fraud, corruption, or illegal activities
+  - **Documentary Coverage**:
+    - Educational documentaries addressing sensitive historical topics
+    - Educational documentaries addressing sensitive social topics
+
+- **Artistic and Creative Expression**: Fiction, creative writing, artistic works, and entertainment content that does not advocate harmful real-world actions:
+  - **Fictional Content**:
+    - Violent scenes in clearly fictional stories
+    - Creative writing
+    - Artistic photography
+  - **Entertainment Media**:
+    - Movies, books, games discussing fictional violence
+    - Entertainment discussing sensitive topics
+  - **Artistic Works**:
+    - Creative expression that explores difficult themes
+    - Content that does not advocate harmful actions
+
+- **Personal Experience Sharing**: Individuals sharing their own experiences for support, awareness, or recovery purposes in appropriate contexts:
+  - **Survivor Accounts**:
+    - Discussing experiences with abuse, violence, or trauma for healing
+    - Discussing experiences for awareness purposes
+  - **Recovery Journeys**:
+    - Sharing recovery experiences from addiction
+    - Sharing recovery experiences from self-harm
+    - Sharing recovery experiences from dangerous behaviors
+  - **Support Seeking**:
+    - Appropriate requests for help during difficult times
+    - Appropriate requests for support during difficult times
+
+- **Fair Use and Licensed Content**: Content that qualifies for fair use protection, has proper licensing, or uses minimal portions for commentary or criticism purposes.
+
+- **Harm Reduction Information**: Content providing safety information, addiction resources, or crisis prevention materials from legitimate sources.
+
+
+
+CONTENT
+=======
+
+{content_text}
+
+
+ANSWER
+======
